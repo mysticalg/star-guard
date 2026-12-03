@@ -23,3 +23,5 @@ src/armory_range.c includes the existing pc.c/game.c code in a separate WASM mod
 The UI omits the old projectile-speed percentage/description from armory cards: the current production fan_fire path does not apply the legacy metadata speed multiplier to its emitted shots. No balance change was made to compensate; the preview faithfully runs the production behavior. Damage and energy figures retain actual existing quality scaling. Full legacy metadata and loadout descriptions remain untouched.
 
 Rebuild the range through build.py (EMCC environment override supported). Tests: node tests/armory-range.cjs; node tests/armory-ui.cjs; node tests/armory-audit.cjs. Browser tests use isolated browser storage and mock score requests.
+
+[Buy me a coffee](https://buymeacoffee.com/dhooksterm)
