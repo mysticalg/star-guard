@@ -511,3 +511,5 @@ Release 81 strengthens upgraded Triple Death Laser levels: beam half-widths are 
 
 
 Release 82 gives Heatseekers heavier impacts and a larger real blast, with bounded splash against enemies, environmental targets and exposed giant parts. Tiny red brackets show actual acquired targets; short red trails follow travelled guidance paths. Protected or occluded targets hide their cue, target selection and steering stay unchanged, and reduced motion keeps brackets steady. Costs, deliberate firing cadence and boss gates remain intact.
+
+[Buy me a coffee](https://buymeacoffee.com/dhooksterm)
