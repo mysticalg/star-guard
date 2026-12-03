@@ -6,3 +6,5 @@ Original wave four-row image preserved here. Production1536x1536atlas packs four
 Original tool outputs: exec-eedd0adc-5f66-4dce-9a6e-e827d7848739.png; exec-f0d36222-0b84-4cca-aa74-567f6903eeb5.png; exec-dca64f56-bd42-4e7a-a056-ca6d200abfe2.png. Stored under Codex generated_images/01a172c3-fd35-76b3-8886-faddb5fe7f38/ and production originals alongside this receipt.
 
 [Buy me a coffee](https://buymeacoffee.com/dhooksterm)
+
+Donate with crypto — Solana (SOL): `G7UcLGoFL8fMuJk1D2eHBCtX8sLYedLZygg4kmK9Kwuw`
