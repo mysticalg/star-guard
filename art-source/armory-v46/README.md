@@ -25,3 +25,5 @@ The UI omits the old projectile-speed percentage/description from armory cards: 
 Rebuild the range through build.py (EMCC environment override supported). Tests: node tests/armory-range.cjs; node tests/armory-ui.cjs; node tests/armory-audit.cjs. Browser tests use isolated browser storage and mock score requests.
 
 [Buy me a coffee](https://buymeacoffee.com/dhooksterm)
+
+Donate with crypto — Solana (SOL): `G7UcLGoFL8fMuJk1D2eHBCtX8sLYedLZygg4kmK9Kwuw`
